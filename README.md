@@ -4,13 +4,6 @@
 
 </div>
 
-
-hi...
-
-</div>
-
----
-
 ### about
 
 - computer engineering student :)
