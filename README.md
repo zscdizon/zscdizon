@@ -21,7 +21,7 @@
 
 ### projects
 
-**StudyBuddy** — study productivity web app for Computer Engineering students.
+**StudyBuddy** - study productivity web app for Computer Engineering students.
 
 ---
 
