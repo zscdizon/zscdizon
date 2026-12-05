@@ -25,6 +25,6 @@ i like burritos and collecting physical things...
 
 <div align="center">
 
-`that's about it.`
+`bye`
 
 </div>
