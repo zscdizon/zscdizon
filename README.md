@@ -6,9 +6,7 @@
 
 ### about
 
-- computer engineering student :)
-- i like burritos and i like collecting physical things...
-- currently learning and building things!
+i like burritos and collecting physical things...
 
 ### tools
 
