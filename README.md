@@ -8,8 +8,4 @@
 
 pray that you gotta prove
 
-<div align="center">
-
-`bye`
-
 </div>
