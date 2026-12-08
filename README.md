@@ -4,9 +4,9 @@
 
 </div>
 
-### about
+### zzz
 
-i like burritos and collecting physical things...
+pray that you gotta prove
 
 <div align="center">
 
